@@ -1,0 +1,35 @@
+﻿# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE
+.vscode/
+.idea/
+
+# Operating systems
+.DS_Store
+Thumbs.db
+
+# ROS
+build/
+install/
+log/
+
+# Generated training outputs
+runs/
+*.pt
+*.onnx
+
+# Large datasets
+datasets/*
+!datasets/.gitkeep
