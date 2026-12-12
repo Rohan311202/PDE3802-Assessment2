@@ -94,3 +94,35 @@ offline pose verification remain assigned to Member 2.
 
 The next implementation milestone for Member 1 is
 Week 11 Lab 2: ROS 2, TF and RViz integration.
+
+## Dataset Orientation Correction - 12 December 2026
+
+Following feedback from Member 2, the sideways object
+images were corrected using OpenCV.
+
+- Applied a 90-degree clockwise rotation.
+- Preserved the original image datasets.
+- Separated AC remote and TV remote image batches.
+- Visually inspected the corrected images.
+- Prepared four corrected ZIP archives.
+- Transferred the corrected datasets to Member 2.
+
+### Corrected Dataset Inventory
+
+| Dataset | Expected raw image count |
+| --- | ---: |
+| AC remote | 160 |
+| TV remote | 240 |
+| Tape dispenser | 77 |
+| Mixed objects | 50 |
+| Total | 527 |
+
+The original calibration and background images remain unchanged.
+The corrected images are intended for model training.
+Final image selection and manual annotation remain the
+responsibility of Member 2.
+
+Existing annotations must be adjusted if reused on rotated images.
+Live pose estimation must use calibration parameters matching
+the actual camera image orientation and resolution.
+
