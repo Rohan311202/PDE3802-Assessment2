@@ -76,7 +76,7 @@ All physical dimensions and 3D keypoint coordinates (`k0`–`k5`) are defined in
 | Object | Detection Method | TF Frame Name | Physical Dimensions (cm) | Pose Solver |
 | :--- | :--- | :--- | :--- | :--- |
 | **Tissue Box** | ArUco (`DICT_5X5_100`, ID `0`) | `tissue_box` | `21.5 × 10.8 × 6.6` (`0.050 m` marker) | `SOLVEPNP_IPPE_SQUARE` |
-| **Phone** | ArUco (`DICT_5X5_100`, ID `1`) | `phone` | `14.7 × 7.1 × 0.8` (`0.050 m` marker) | `SOLVEPNP_IPPE_SQUARE` |
+| **Phone** | ArUco (`DICT_5X5_100`, ID `1`) | `phone` | `15.0 × 6.7 × 1.0` (`0.050 m` marker) | `SOLVEPNP_IPPE_SQUARE` |
 | **AC Remote Control** | YOLO11n-pose (6 keypoints) | `ac_remote` | `14.2 × 5.3 × 1.2` | `SOLVEPNP_SQPNP` + Refine |
 | **Tape Dispenser** | YOLO11n-pose (6 keypoints) | `tape_dispenser` | `17.0 × 6.8 (front) / 8.1 (back) × 11.5` | `SOLVEPNP_SQPNP` + Refine |
 | **TV Remote Control** | YOLO11n-pose (6 keypoints) | `tv_remote` | `19.8 × 5.0 × 0.8 (front) / 2.2 (back)` | `SOLVEPNP_SQPNP` + Refine |
