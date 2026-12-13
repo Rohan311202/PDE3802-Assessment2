@@ -12,5 +12,5 @@
 | `k1` | Bottom-right corner of the black casing under the Source button resting on the table (directly under `k2`). | 0.050 | 0.000 | 0.000 |
 | `k2` | Top-right corner of the silver face next to the Source button. | 0.050 | 0.000 | 0.008 |
 | `k3` | Top-left corner of the silver face next to the Power button. | 0.000 | 0.000 | 0.008 |
-| `k4` | Left edge of the silver face aligned with the bottom of the DMP Zoom button right when it starts to curve. | 0.000 | 0.178 | 0.022 |
-| `k5` | Right edge of the silver face aligned with the bottom of the Exit button right when it starts to curve. | 0.050 | 0.178 | 0.022 |
+| `k4` | Right edge of the silver face aligned with the bottom of the Exit button right when it starts to curve. | 0.050 | 0.178 | 0.022 |
+| `k5` | Left edge of the silver face aligned with the bottom of the DMP Zoom button right when it starts to curve. | 0.000 | 0.178 | 0.022 |
