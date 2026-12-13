@@ -1,0 +1,56 @@
+# PDE3802 Assessment 2 - object configuration
+# All distances in METRES. Edit this file, not the Python code.
+
+parent_frame: camera_optical_frame   # TF parent for every object
+smoothing_alpha: 0.6                 # 1.0 = no smoothing, 0.3 = very smooth (more lag)
+
+camera:
+  device: 0                          # /dev/video0
+  width: 640
+  height: 480                        # must match the calibration resolution
+  fps: 15
+  calib_file: /root/ros2_ws/src/pde3802_pose/config/calib.npz
+
+aruco:
+  enabled: true
+  dictionary: DICT_5X5_100
+  marker_length_m: 0.050             # update with your friend's ruler measurement of the BLACK square in metres
+  markers:                           # marker id : TF frame name (must be unique)
+    0: tissue_box
+    1: phone
+
+keypoint_model:
+  enabled: true                      # enabled with your trained YOLO11-pose model
+  path: /root/ros2_ws/src/pde3802_pose/models/best_ncnn_model
+  imgsz: 416                         # same as used for export
+  conf: 0.5                          # object confidence threshold
+  kpt_conf: 0.5                      # keypoint confidence threshold
+  max_reproj_px: 8.0                 # reject poses with a larger re-projection error
+  objects:
+    ac_remote:
+      frame: ac_remote
+      points:
+        - [0.000, 0.000, 0.000]
+        - [0.045, 0.000, 0.000]
+        - [0.036, 0.100, 0.000]
+        - [0.009, 0.100, 0.000]
+        - [0.022, 0.041, 0.000]
+        - [0.036, 0.061, 0.000]
+    tape_dispenser:
+      frame: tape_dispenser
+      points:
+        - [0.000, 0.000, 0.000]
+        - [0.032, 0.000, 0.000]
+        - [0.006, 0.030, 0.033]
+        - [0.049, 0.030, 0.031]
+        - [0.010, 0.158, 0.098]
+        - [0.038, 0.158, 0.098]
+    tv_remote:
+      frame: tv_remote
+      points:
+        - [0.000, 0.000, 0.000]
+        - [0.050, 0.000, 0.000]
+        - [0.050, 0.000, 0.008]
+        - [0.000, 0.000, 0.008]
+        - [0.050, 0.178, 0.022]
+        - [0.000, 0.178, 0.022]
