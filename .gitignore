@@ -1,4 +1,4 @@
-﻿# Python
+# Python
 __pycache__/
 *.pyc
 .venv/
@@ -32,4 +32,13 @@ runs/
 
 # Large datasets
 datasets/*
-!datasets/.gitkeep
+.Xauthority
+id_rsa
+id_ed25519
+credentials.json
+secrets.json
+*.pfx
+*.p12
+
+# Trained model retained separately
+/ros_integration/pde3802_pose/models/best_ncnn_model/
